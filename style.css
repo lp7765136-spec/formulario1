@@ -1,0 +1,168 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(135deg,#ffd6e8,#ffeef5,#fbe4ff);
+
+}
+
+.container{
+
+    width:100%;
+    display:flex;
+    justify-content:center;
+    padding:20px;
+
+}
+
+.card{
+
+    width:430px;
+    background:white;
+    border-radius:25px;
+    padding:35px;
+    box-shadow:0 15px 35px rgba(255,105,180,.25);
+
+}
+
+.header{
+
+    text-align:center;
+    margin-bottom:25px;
+
+}
+
+.icon{
+
+    font-size:60px;
+
+}
+
+.header h1{
+
+    color:#d63384;
+    margin:10px 0;
+
+}
+
+.header p{
+
+    color:#777;
+
+}
+
+.input-box{
+
+    margin-bottom:18px;
+
+}
+
+label{
+
+    display:block;
+    margin-bottom:6px;
+    color:#d63384;
+    font-weight:600;
+
+}
+
+input,
+select{
+
+    width:100%;
+    padding:13px;
+    border:2px solid #ffd3e3;
+    border-radius:15px;
+    outline:none;
+    transition:.3s;
+
+}
+
+input:focus,
+select:focus{
+
+    border-color:#ff66a3;
+    box-shadow:0 0 10px rgba(255,105,180,.3);
+
+}
+
+.radio-group{
+
+    margin:18px 0;
+
+}
+
+.radio{
+
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin:8px 0;
+
+}
+
+.radio input{
+
+    width:auto;
+
+}
+
+.check{
+
+    display:flex;
+    gap:10px;
+    align-items:center;
+    margin:20px 0;
+
+}
+
+.check input{
+
+    width:auto;
+
+}
+
+button{
+
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:30px;
+
+    background:linear-gradient(90deg,#ff5fa2,#ff89c2);
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 25px rgba(255,105,180,.4);
+
+}
+
+small{
+
+    color:red;
+    font-size:12px;
+
+}
